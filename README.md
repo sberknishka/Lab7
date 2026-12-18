@@ -1,6 +1,6 @@
 # Lint Lab: статический анализ и линтеры
 
-![Lint & Static Analysis](https://github.com/<USER>/<REPO>/actions/workflows/lint.yml/badge.svg)
+![Lint & Static Analysis](https://github.com/sberknishka/Lab7/actions/workflows/lint.yml/badge.svg)
 
 Starter-репозиторий для лабораторной работы по статическому анализу и линтерам.
 
